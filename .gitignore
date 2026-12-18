@@ -11,4 +11,16 @@ data
 *.out
 eval
 *.npz
-**/tmp
+**/tmpdata/
+output/
+*.ply
+*.zip
+*.tar.gz
+*.pth
+*.mat
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+wandb/
+.DS_Store
+.vscode/
